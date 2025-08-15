@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medication | SevaSathi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    .center-section {
+      height: 30vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-color: #f8f9fa;
+      padding: 1px;
+    }
+
+    .custom-img {
+      width: 100%;
+      height: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+
+
+    
+    <!-- nav bar  -->
+
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary       ">
+
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="medbot.html">SEVASATHI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="main.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle active" href="main.html" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="true">
+                            More
+                        </a>
+                        <ul class="dropdown-menu   ">
+                            <li><a class="dropdown-item active" href="https://www.health.harvard.edu/blog">Blogs</a>
+                            </li>
+                            <li><a class="dropdown-item active" href="healthcare tips.html">Healthcare Tips
+                                </a></li>
+                            <li>
+                                <hr class="dropdown-divider ">
+                            </li>
+                            <li><a class="dropdown-item active" href="aboutus.html">About us</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+
+
+
+
+
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input id="searchInput" class="form-control me-2" type="search"
+                        placeholder="Search (e.g. about, contact, home)" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+<!-- Header -->
+<div class="center-section bg-success text-white">
+  <div>
+    <h1 class="display-5 fw-bold">Medication Guidance</h1>
+    <p class="lead">“Right medicine with the right care leads to better health.”</p>
+  </div>
+</div>
+
+<!-- Intro -->
+<div class="container my-5 text-center">
+  <h2 class="text-success mb-4">Understanding Medication</h2>
+  <p class="text-muted fs-5">Medications are vital for managing health conditions, preventing illness, and improving quality of life when taken properly under expert guidance.</p>
+</div>
+
+<!-- Doctor List Section -->
+<div class="container mb-5">
+  <h3 class="text-success text-center mb-4">Meet Our Trusted Doctors</h3>
+  <div class="row g-4 text-center">
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Dr. xyz</h5>
+          <p class="card-text">General Physician<br>MBBS, MD - 12 Years Experience</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Dr. efg</h5>
+          <p class="card-text">Pharmacology Expert<br>MBBS, DPharm - 15 Years Experience</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Dr. abc</h5>
+          <p class="card-text">Nutrition & Medication<br>MBBS, MSc Nutrition - 10 Years Experience</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Precautions Section -->
+<div class="container mb-5">
+  <h3 class="text-success text-center mb-4">Precautions & Warnings</h3>
+  <div class="card p-4 shadow-sm">
+    <ul>
+      <li>Always take medicine as prescribed by a certified doctor.</li>
+      <li>Check expiry dates before use.</li>
+      <li>Do not self-medicate or overdose.</li>
+      <li>Store medication in a cool, dry place.</li>
+      <li>Report any side effects to your doctor immediately.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Multivitamin Column -->
+<div class="container mb-5">
+  <h3 class="text-success text-center mb-4">Multivitamin Basics</h3>
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="medication.jpg" class="img-fluid custom-img" alt="Multivitamins">
+    </div>
+    <div class="col-md-6">
+      <p class="fs-5">
+        Multivitamins are supplements that contain a combination of vitamins and minerals. They help fill nutritional gaps in your diet, especially if you’re missing out on key nutrients.
+      </p>
+      <ul>
+        <li>Boost immunity and energy levels</li>
+        <li>Support bone and heart health</li>
+        <li>Not a replacement for a healthy diet</li>
+        <li>Choose based on age, gender, and health needs</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Call to Action -->
+<div class="text-center mb-5">
+  <h4 class="text-success fw-semibold"> Need Help With Your Medication Plan?</h4>
+  <p class="text-muted">Consult a certified doctor or ask SevaSathi for tailored advice.</p>
+  <a href="medbot.html" class="btn btn-success btn-lg">Ask SevaSathi</a>
+  <a href="form.html" class="btn btn-primary btn-lg">Book Appointment</a>
+</div>
+
+<!-- Footer -->
+<footer class="bg-success text-white pt-5 pb-4">
+  <div class="container text-md-left">
+    <div class="row text-md-left">
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">SevaSathi</h5>
+        <p>We guide you with the right medication, expert support, and wellness solutions for a better tomorrow.</p>
+      </div>
+
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">Explore</h5>
+        <p><a href="main.html" class="text-white text-decoration-none">Home</a></p>
+        <p><a href="yoga.html" class="text-white text-decoration-none">Yoga</a></p>
+        <p><a href="ayurveda.html" class="text-white text-decoration-none">Ayurveda</a></p>
+        <p><a href="aboutus.html" class="text-white text-decoration-none">About Us</a></p>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col-md-12 text-center bg-primary py-2">
+        <p class="mb-0"><a href="main.html" class="text-white text-decoration-none">More Information</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+<script>
+        function handleSearch(event) {
+            event.preventDefault(); // Prevent form from submitting normally
+            const input = document.getElementById("searchInput").value.trim().toLowerCase();
+
+            switch (input) {
+                case "yoga":
+                    window.location.href = "yoga.html";
+                    break;
+                case "main":
+                    window.location.href = "main.html";
+                    break;
+                case "nutrition":
+                    window.location.href = "nutrition.html";
+                    break;
+                case "aboutus":
+                    window.location.href = "aboutus.html";
+                    break;
+                case "medication":
+                    window.location.href = "medication.html";
+                    break;
+
+
+                case "Blogs":
+                    window.location.href = "https://www.health.harvard.edu/blog";
+                    break;
+
+
+
+
+
+
+
+
+
+
+
+                default:
+                    alert("Page not found. Try: about, contact, home, or team.");
+            }
+
+            return false;
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

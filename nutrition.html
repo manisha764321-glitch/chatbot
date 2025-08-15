@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutrition Tips</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+
+  <style>
+    .center-section {
+      height: 30vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-color: #f8f9fa;
+      padding: 1px;
+    }
+
+    h1 {
+      margin-bottom: 1px;
+      font-size: 2rem;
+    }
+
+    p {
+      margin-bottom: 0;
+      font-size: 1rem;
+    }
+
+    .custom-img {
+      width: 100%;
+      height: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary       ">
+
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="medbot.html">SEVASATHI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="main.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle active" href="main.html" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="true">
+                            More
+                        </a>
+                        <ul class="dropdown-menu   ">
+                            <li><a class="dropdown-item active" href="https://www.health.harvard.edu/blog">Blogs</a>
+                            </li>
+                            <li><a class="dropdown-item active" href="healthcare tips.html">Healthcare Tips
+                                </a></li>
+                            <li>
+                                <hr class="dropdown-divider ">
+                            </li>
+                            <li><a class="dropdown-item active" href="aboutus.html">About us</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+
+
+
+
+
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input id="searchInput" class="form-control me-2" type="search"
+                        placeholder="Search (e.g. about, contact, home)" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </nav>
+
+
+
+  <!-- Hero Section -->
+  <div class="center-section bg-success text-white">
+    <div>
+      <h1 class="display-5 fw-bold">Nutrition Tips</h1>
+      <p class="lead">"Eat to nourish your body, not just to satisfy your cravings."</p>
+    </div>
+  </div>
+
+  <!-- Introduction Section -->
+  <div class="container px-4 text-center my-5">
+    <div class="row gx-5 align-items-center text p-4 rounded">
+      <!-- Left Column -->
+      <div class="col-md-6">
+        <div class="p-3">
+          <h1 class="mb-3">Why Nutrition Matters</h1>
+          <p class="mb-4">
+            Good nutrition is the foundation of health and wellness. It fuels your body, boosts immunity, improves mood,
+            and helps prevent chronic diseases. A balanced diet includes a variety of fruits, vegetables, proteins,
+            whole grains, and healthy fats.
+          </p>
+          <div class="d-flex justify-content-center gap-3">
+            <button type="button" class="btn btn-light bg-success text-white">Ask Seva Sathi</button>
+            <a href="main.html" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <!-- Right Column: Image -->
+      <div class="col-md-6">
+        <div class="p-3">
+          <img src="hospital.jpg" alt="Nutrition Image" class="img-fluid custom-img">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Tips Section -->
+  <div class="container py-5 text-center">
+    <h2 class="mb-4 text-success fw-bold">Essential Nutrition Tips</h2>
+    <p class="mb-5 text-muted fs-5">
+      Healthy eating is not a diet, it's a lifestyle. Discover the building blocks of a nourished life.
+    </p>
+
+    <div class="row">
+      <!-- Healthy Eating Habits -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-success"> Healthy Eating Habits</h5>
+            <ul class="text-start">
+              <li>Eat more fresh fruits & veggies</li>
+              <li>Limit processed foods & sugar</li>
+              <li>Control portion sizes</li>
+              <li>Stay hydrated</li>
+              <li>Eat at regular intervals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Essential Nutrients -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-success">Essential Nutrients</h5>
+            <ul class="text-start">
+              <li>Proteins – for repair and strength</li>
+              <li>Carbohydrates – for energy</li>
+              <li>Fats – healthy fats for the brain</li>
+              <li>Vitamins & minerals – immune support</li>
+              <li>Fiber – for digestive health</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Daily Nutrition Tips -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-success"> Daily Nutrition Tips</h5>
+            <ul class="text-start">
+              <li>Start your day with a healthy breakfast</li>
+              <li>Plan meals ahead of time</li>
+              <li>Read food labels carefully</li>
+              <li>Snack smart — nuts & fruits</li>
+              <li>Cook at home whenever possible</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="mt-5">
+      <h4 class="text-success fw-semibold mb-3">Ready to Eat Smart?</h4>
+      <p class="text-muted mb-3">Start your nutrition journey today — your body will thank you!</p>
+      <a href="form.html" class="btn btn-success btn-lg">Book Appointment</a>
+      <a href="medbot.html" class="btn btn-outline-success btn-lg">Ask SEVASATHI</a>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Footer -->
+  <footer class="bg-success text-white pt-5 pb-4 mt-5">
+    <div class="container text-md-left">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 font-weight-bold">Seva Sathi</h5>
+          <p>Your trusted partner in health, nutrition, and wellness. Helping you make informed food choices every day.</p>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 font-weight-bold">Explore</h5>
+          <p><a href="main.html" class="text-white text-decoration-none">Home</a></p>
+          <p><a href="healthcare tips.html" class="text-white text-decoration-none">Healthcare tips</a></p>
+          <p><a href="yoga.html" class="text-white text-decoration-none">Yoga</a></p>
+          <p><a href="aboutus.html" class="text-white text-decoration-none">About Us</a></p>
+
+
+        </div>
+      </div>
+
+
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Bottom -->
+      <div class="row mt-4">
+        <div class="col-md-12 text-center bg-primary py-2">
+          <p class="mb-0">
+            <a href="main.html" class="text-white text-decoration-none">Explore More Nutrition Resources</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <script>
+        function handleSearch(event) {
+            event.preventDefault(); // Prevent form from submitting normally
+            const input = document.getElementById("searchInput").value.trim().toLowerCase();
+
+            switch (input) {
+                case "yoga":
+                    window.location.href = "yoga.html";
+                    break;
+                case "main":
+                    window.location.href = "main.html";
+                    break;
+                case "nutrition":
+                    window.location.href = "nutrition.html";
+                    break;
+                case "aboutus":
+                    window.location.href = "aboutus.html";
+                    break;
+                case "medication":
+                    window.location.href = "medication.html";
+                    break;
+
+
+                case "Blogs":
+                    window.location.href = "https://www.health.harvard.edu/blog";
+                    break;
+
+
+
+
+
+
+
+
+
+
+
+                default:
+                    alert("Page not found. Try: about, contact, home, or team.");
+            }
+
+            return false;
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

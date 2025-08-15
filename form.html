@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Appointment Booking | SevaSathi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+</head>
+<body>
+
+
+
+<!-- nav bar -->
+
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary       ">
+
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="#">SEVASATHI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="main.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle active" href="main.html" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="true">
+                            More
+                        </a>
+                        <ul class="dropdown-menu   ">
+                            <li><a class="dropdown-item active" href="https://www.health.harvard.edu/blog">Blogs</a>
+                            </li>
+                            <li><a class="dropdown-item active" href="healthcare tips.html">Healthcare Tips
+                                </a></li>
+                            <li>
+                                <hr class="dropdown-divider ">
+                            </li>
+                            <li><a class="dropdown-item active" href="aboutus.html">About us</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+
+
+
+
+
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input id="searchInput" class="form-control me-2" type="search"
+                        placeholder="Search (e.g. about, contact, home)" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+
+
+
+            </div>
+            </div>
+    </nav>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Appointment Form Section -->
+<div class="container py-5">
+  <h2 class="text-center text-success mb-4">Book Your Appointment</h2>
+  <p class="text-center text-muted mb-5">Fill in the form below and our team will contact you shortly.</p>
+
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <form class="p-4 shadow rounded bg-light">
+
+        <!-- Name -->
+        <div class="mb-3">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="email" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <!-- Phone -->
+        <div class="mb-3">
+          <label for="phone" class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+        </div>
+
+        <!-- Date -->
+        <div class="mb-3">
+          <label for="date" class="form-label">Preferred Date</label>
+          <input type="date" class="form-control" id="date" required>
+        </div>
+
+        <!-- Time -->
+        <div class="mb-3">
+          <label for="time" class="form-label">Preferred Time</label>
+          <input type="time" class="form-control" id="time" required>
+        </div>
+
+        <!-- Doctor Selection -->
+        <div class="mb-3">
+          <label for="doctor" class="form-label">Select Doctor</label>
+          <select class="form-select" id="doctor" required>
+            <option selected disabled value="">Choose a doctor</option>
+            <option>Dr. Asha Mehta – General Physician</option>
+            <option>Dr. Rakesh Sharma – Pharmacology</option>
+            <option>Dr. Neha Verma – Nutritionist</option>
+          </select>
+        </div>
+
+        <!-- Message -->
+        <div class="mb-3">
+          <label for="message" class="form-label">Your Message / Health Concern</label>
+          <textarea class="form-control" id="message" rows="4" placeholder="Write here..."></textarea>
+        </div>
+
+        <!-- Submit -->
+        <div class="d-grid">
+          <button type="submit" class="btn btn-success btn-lg">Submit Appointment</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- footer -->
+
+    <footer class="bg-success text-white pt-5 pb-4 mt-5">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+
+                <!-- Logo / About -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">Yoga Bliss</h5>
+                    <p>Bringing balance to your life through mindful movement and breath. Start your wellness
+                        journey today.</p>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">Explore</h5>
+                    <p><a href="main.html" class="text-white text-decoration-none">Home</a></p>
+                    <p><a href="medication.html" class="text-white text-decoration-none">Medication</a></p>
+                    <p><a href="ayurveda.html" class="text-white text-decoration-none">Ayurveda</a></p>
+                    <p><a href="aboutus.html" class="text-white text-decoration-none">About us</a></p>
+                    <p><a href="nutrition.html" class="text-white text-decoration-none">Nutrition</a></p>
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="row mt-4">
+            <div class="col-md-12 text-center">
+                <p class="mb-0"> More info</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </footer>
+
+
+
+
+
+
+    <!-- script for search barr---------------------------------------------------------------------------------------------------------- -->
+
+    <script>
+        function handleSearch(event) {
+            event.preventDefault(); // Prevent form from submitting normally
+            const input = document.getElementById("searchInput").value.trim().toLowerCase();
+
+            switch (input) {
+                case "yoga":
+                    window.location.href = "yoga.html";
+                    break;
+                case "main":
+                    window.location.href = "main.html";
+                    break;
+                case "nutrition":
+                    window.location.href = "nutrition.html";
+                    break;
+                case "aboutus":
+                    window.location.href = "aboutus.html";
+                    break;
+                case "medication":
+                    window.location.href = "medication.html";
+                    break;
+
+
+                case "Blogs":
+                    window.location.href = "https://www.health.harvard.edu/blog";
+                    break;
+
+
+
+
+
+
+
+
+
+
+
+                default:
+                    alert("Page not found. Try: about, contact, home, or team.");
+            }
+
+            return false;
+        }
+    </script>
+
+
+
+<!-- Bootstrap Script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

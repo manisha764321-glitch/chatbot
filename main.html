@@ -1,0 +1,1277 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .custom-img {
+            width: 100%;
+            height: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+
+
+
+
+
+
+
+
+
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .center-section {
+            height: 30vh;
+            display: flex;
+
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #f8f9fa;
+            padding: 1px;
+            /* Small padding */
+
+
+        }
+
+        h1 {
+            margin-bottom: 1px;
+            /* Tighter spacing between heading and caption */
+            font-size: 2rem;
+        }
+
+        p {
+            margin-bottom: 0;
+            font-size: 1rem;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .icon-circle {
+            width: 48px;
+            height: 48px;
+            background-color: #d1e7dd;
+            /* soft green background */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0f5132;
+            /* dark green text/icon */
+            margin-right: 15px;
+            font-size: 24px;
+        }
+
+        .feature-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .section-heading {
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .text-muted {
+            font-size: 0.95rem;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*code for chatboat-------------------------------------------------------------*/
+
+
+
+
+body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f9f9;
+    }
+
+    /* Floating Button */
+    .chat-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #00796B;
+        color: white;
+        border: none;
+        padding: 15px;
+        border-radius: 50%;
+        cursor: pointer;
+        box-shadow: 0px 4px 6px rgba(0,0,0,0.3);
+        font-size: 20px;
+    }
+
+    /* Chat Window */
+    .chat-window {
+        position: fixed;
+        bottom: 80px;
+        right: 20px;
+        width: 350px;
+        height: 500px;
+        background: white;
+        border-radius: 10px;
+        display: none;
+        flex-direction: column;
+        overflow: hidden;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .chat-header {
+        background: #00796B;
+        color: white;
+        padding: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .lang-toggle {
+        background: white;
+        color: #00796B;
+        border: none;
+        padding: 5px 8px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    #webchat {
+        flex: 1;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- nav bar  -->
+
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary       ">
+
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="medbot.html">SEVASATHI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="main.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle active" href="main.html" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="true">
+                            More
+                        </a>
+                        <ul class="dropdown-menu   ">
+                            <li><a class="dropdown-item active" href="https://www.who.int/">WHO</a>
+                            </li>
+                            
+                            <li><a class="dropdown-item active" href="healthcare tips.html">Healthcare Tips
+                                </a></li>
+                            <li>
+                                <hr class="dropdown-divider ">
+                            </li>
+                            <li><a class="dropdown-item active" href="aboutus.html">About us</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+
+
+
+
+
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input id="searchInput" class="form-control me-2" type="search"
+                        placeholder="Search (e.g. about, contact, home)" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    <!-- main body ------------ -->
+
+
+
+    <div class="container px-4 text-center my-5">
+        <div class="row gx-5 align-items-center text-bg-success p-4 rounded">
+
+            <!-- Left Column: Text and Buttons -->
+            <div class="col-md-6">
+                <div class="p-3">
+                    <h1 class="mb-3">Smart Care for a Healthier Tomorrow</h1>
+                    <p class="mb-4">Experience compassionate healthcare with our dedicated team of
+                        professionals. We're
+                        here to provide personalized care for you and your loved ones.</p>
+
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="form.html" class="btn btn-primary">Book Appointment </a>
+                        
+                        <a href="medbot.html" class="btn btn-lighty">Ask Seva Sathi</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Image -->
+            <div class="col-md-6">
+                <div class="p-3">
+                    <img src="image 1.jpeg" alt="Healthcare Image" class="img-fluid custom-img">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 1st  page  -->
+
+    <!-- heading  -->
+
+
+    <div class="center-section">
+        <div>
+            <h1 class="text-success text-center mb-4">Caring for You, Every Step of the Way </h1>
+            <p class="text-muted text-center mb-4"> Whether you're seeking guidance, managing treatment, or simply have questions,
+                we're here to support you with care that understands your needs. </p>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- options ------------------------------------------------------------------------------------------------------ -->
+
+    <div class=" bg-opacity-50 py-5">
+        <div class="container">
+            <div class="row justify-content-center g-4">
+
+                <!-- Card 1: Medication -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="row g-0">
+                            <div class="col-4">
+                                <img src="image 1.jpeg" class="img-fluid rounded-start" alt="Medication Image">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title">Medication</h5>
+                                    <p class="card-text">Check dosage, use, and safety.</p>
+                                    <a href="medication.html" class="btn btn-primary">Learn more </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Yoga -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="row g-0">
+                            <div class="col-4">
+                                <img src="image 2.jpeg" class="img-fluid rounded-start" alt="Yoga Image">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title">Yoga</h5>
+                                    <p class="card-text">Yoga for pain, stress & sleep.</p>
+                                    <a href="yoga.html" class="btn btn-primary">Learn more </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Ayurveda -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="row g-0">
+                            <div class="col-4">
+                                <img src="image 4.jpeg" class="img-fluid rounded-start" alt="Ayurveda Image">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title">Ayurveda</h5>
+                                    <p class="card-text">Herbal tips for everyday health.</p>
+                                    <a href="ayurveda.html" class="btn btn-primary">Learn more </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- 2nd page--------------------------------------------------------------------------------------------------------------------- -->
+
+
+
+    <!-- Why Choose Seva Sathi Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left Column: Image -->
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="hospital.jpg" alt="Why Choose Us" class="img-fluid rounded shadow">
+                </div>
+
+                <!-- Right Column: Features -->
+                <div class="col-md-6">
+                    <h2 class="section-heading">Why Choose Seva Sathi?</h2>
+
+                    <!-- Feature 1 -->
+                    <div class="d-flex align-items-start feature-item">
+                        <div class="icon-circle">
+                            <span class="material-icons">verified</span>
+                        </div>
+                        <div>
+                            <h5 class="fw-semibold mb-1">Experienced Doctors</h5>
+                            <p class="text-muted mb-0">Highly skilled professionals offering expert care with
+                                years of experience.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="d-flex align-items-start feature-item">
+                        <div class="icon-circle">
+                            <span class="material-icons">schedule</span>
+                        </div>
+                        <div>
+                            <h5 class="fw-semibold mb-1">24/7 Service</h5>
+                            <p class="text-muted mb-0">Round-the-clock healthcare access to support you anytime,
+                                anywhere.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="d-flex align-items-start feature-item">
+                        <div class="icon-circle">
+                            <span class="material-icons">medical_services</span>
+                        </div>
+                        <div>
+                            <h5 class="fw-semibold mb-1">Modern Facilities</h5>
+                            <p class="text-muted mb-0">Advanced medical technology ensures accurate diagnosis
+                                and treatment.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="d-flex align-items-start">
+                        <div class="icon-circle">
+                            <span class="material-icons">support_agent</span>
+                        </div>
+                        <div>
+                            <h5 class="fw-semibold mb-1">Patient-Centered Care</h5>
+                            <p class="text-muted mb-0">Personalized care plans tailored to your unique health
+                                needs and goals.</p>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 3rd page ---------------------------------------------------------------------------------------- -->
+
+
+
+    
+<!-- Data‑Driven Disease Section -->
+<div class="container py-5">
+  <h2 class="text-success text-center mb-4">Health Facts from Ayushman Bharat Digital Mission & National Surveys</h2>
+  <p class="text-muted text-center mb-4">Based on official data from ABDM, IDSP & National Health Profile 2022</p>
+
+  <div class="d-flex overflow-auto gap-4 pb-2 px-2" style="scroll-snap-type: x mandatory;">
+    <!-- Diabetes Card -->
+    <div class="card flex-shrink-0" style="min-width: 360px; scroll-snap-align: start;">
+      <div class="card-body">
+        <h5 class="card-title text-success">1. Diabetes Mellitus</h5>
+        <p><strong>Prevalence:</strong> Over 10 crore Indians living with diabetes; another 14 crore are pre‑diabetic :contentReference[oaicite:0]{index=0}</p>
+        <p><strong>Undiagnosed rate:</strong> 13–16 % in ages 45 + in LASI survey :contentReference[oaicite:1]{index=1}</p>
+        <p><strong>Tracking:</strong> Chhattisgarh district integrated 12,600+ registered cases via ABHA IDs → 49 % control rate vs 29 % for non-linked :contentReference[oaicite:2]{index=2}</p>
+      </div>
+    </div>
+    <!-- Hypertension Card -->
+    <div class="card flex-shrink-0" style="min-width: 360px; scroll-snap-align: start;">
+      <div class="card-body">
+        <h5 class="card-title text-success">2. Hypertension</h5>
+        <p><strong>Burden:</strong> One of India’s top NCDs alongside diabetes and cardiovascular disease :contentReference[oaicite:3]{index=3}</p>
+        <p><strong>Control rates:</strong> 49 % in ABDM-linked patients vs. 29 % not linked in Chhattisgarh :contentReference[oaicite:4]{index=4}</p>
+        <p><strong>Risks:</strong> Major cause of stroke, heart- & kidney-disease without early detection</p>
+      </div>
+    </div>
+    <!-- CKD Card -->
+    <div class="card flex-shrink-0" style="min-width: 360px; scroll-snap-align: start;">
+      <div class="card-body">
+        <h5 class="card-title text-success">3. Chronic Kidney Disease (CKD)</h5>
+        <p><strong>Prevalence:</strong> Pilot screening in AP showed CKD in 57–61% of participants :contentReference[oaicite:5]{index=5}</p>
+        <p><strong>Awareness:</strong> Just 1.4 % urban, 16.5 % rural knew they had CKD :contentReference[oaicite:6]{index=6}</p>
+        <p><strong>Concern:</strong> Silent progression—requires early screening & follow-up</p>
+      </div>
+    </div>
+    <!-- Anemia Card -->
+    <div class="card flex-shrink-0" style="min-width: 360px; scroll-snap-align: start;">
+      <div class="card-body">
+        <h5 class="card-title text-success">4. Anemia</h5>
+        <p><strong>Elderly prevalence:</strong> 34 % of men, up to 40 % of women aged 60+ :contentReference[oaicite:7]{index=7}</p>
+        <p><strong>Common Fact:</strong> Among top NCD burden conditions per National Health Profile :contentReference[oaicite:8]{index=8}</p>
+        <p><strong>Need:</strong> Regular hemoglobin checks, iron-rich diet, supplements when required</p>
+      </div>
+    </div>
+    <!-- Other NCDs Card -->
+    <div class="card flex-shrink-0" style="min-width: 360px; scroll-snap-align: start;">
+      <div class="card-body">
+        <h5 class="card-title text-success">5. Other Non-Communicable Diseases (NCDs)</h5>
+        <p><strong>Examples:</strong> Cardiovascular, respiratory, neurological, renal, digestive disorders</p>
+        <p><strong>Burden:</strong> ~116 per 1000 population have at least one NCD :contentReference[oaicite:9]{index=9}</p>
+        <p><strong>Risk factors:</strong> Air pollution (76 %), sedentary lifestyle, unhealthy diet, stress, obesity &gt;35 yrs :contentReference[oaicite:10]{index=10}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- 4th page  -->
+ <!-- Apply for Appointment Section (No Form) -->
+<div class="container py-5" id="apply-appointment">
+  <div class="bg-success text-white p-5 rounded shadow text-center">
+    <h2 class="mb-3">Apply for an Appointment</h2>
+    <p class="mb-4 fs-5">Need to consult a doctor? We're here to help. Click below to begin your booking or chat with our assistant for guidance.</p>
+    
+    <div class="d-flex justify-content-center gap-3">
+      <a href="form.html" class="btn btn-light px-4">Book an Appointment</a>
+      <a href="medbot.html" class="btn btn-outline-light px-4">Ask SevaSathi</a>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- 4th page -->
+<!-- 4th page -->
+
+<!-- Mental Health Support Section with Buttons -->
+<div class="container py-5" id="mental-health">
+  <div class="bg-light p-5 rounded shadow">
+    <h2 class="text-success text-center mb-3">Mental Health Support (WHO Framework)</h2>
+    <p class="text-muted text-center mb-4 fs-5">
+      Supporting mental well-being is your right. Learn when to seek help, find self-care tools, and access the care you deserve.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <h4 class="text-success mb-3">Understanding Mental Health</h4>
+        <ul class="list-group list-group-flush mb-4">
+          <li class="list-group-item">Mental health is a state of well-being—not just the absence of mental disorder.</li>
+          <li class="list-group-item">Over 1 billion people worldwide experience mental health conditions.</li>
+        </ul>
+
+        
+
+        <h4 class="text-success mb-3">When to Seek Help</h4>
+        <ul class="list-group list-group-flush mb-4">
+          <li class="list-group-item">Symptoms like sadness, sleep loss, or anxiety lasting 2+ weeks.</li>
+          <li class="list-group-item">Feeling hopeless, worthless, or unable to cope with daily tasks.</li>
+        </ul>
+
+        <!-- Buttons Section -->
+        <div class="mt-4 d-flex flex-wrap gap-3">
+          <a href="medbot.html" class="btn btn-outline-success px-4">Ask SevaSathi</a>
+          <a href="form.html" class="btn btn-success px-4">Talk to a Specialist</a>
+          <a href="tel:18005990019" class="btn btn-danger px-4">Emergency Help (Tele-MANAS)</a>
+        </div>
+      </div>
+
+      <!-- Image Column -->
+      <div class="col-md-6 text-center">
+        <img src="mental health.jpg" alt="Mental Health Support" class=" img-fluid rounded shadow">
+      </div>
+
+      <!-- WHO Note -->
+      <div class="col-12 mt-5">
+        <h4 class="text-success mb-3">WHO Guidance</h4>
+        <p class="text-muted">
+          WHO recommends integrating mental health care into primary health systems and community services—emphasizing dignity, rights, and access. Services should not isolate people but support them within families and communities.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- footer -->
+
+    <footer class="bg-success text-white pt-5 pb-4 mt-5">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+
+                <!-- Logo / About -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">Yoga Bliss</h5>
+                    <p>Bringing balance to your life through mindful movement and breath. Start your wellness
+                        journey today.</p>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">Explore</h5>
+                    <p><a href="main.html" class="text-white text-decoration-none">Home</a></p>
+                    <p><a href="medication.html" class="text-white text-decoration-none">Medication</a></p>
+                    <p><a href="ayurveda.html" class="text-white text-decoration-none">Ayurveda</a></p>
+                    <p><a href="aboutus.html" class="text-white text-decoration-none">About us</a></p>
+                    <p><a href="nutrition.html" class="text-white text-decoration-none">Nutrition</a></p>
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="row mt-4">
+            <div class="col-md-12 text-center">
+                <p class="mb-0"> More info</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- code for chatboat ----------------------------------------------------------------------------------------------------------------------- -->
+
+
+<!-- Floating Chat Button -->
+<button class="chat-button" id="chat-toggle">💬</button>
+
+<!-- Chat Window -->
+<div class="chat-window" id="chat-window">
+    <div class="chat-header">
+        💚 Sevasathi - Healthcare Chat
+        <button class="lang-toggle" id="lang-toggle">हिंदी</button>
+    </div>
+    <div id="webchat"></div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/rasa-webchat/lib/index.min.js"></script>
+<script>
+    let currentLanguage = "en";
+
+    function loadChatbot(language) {
+        document.getElementById("webchat").innerHTML = ""; // Clear previous chat
+        WebChat.default({
+            initPayload: '/greet',
+            customData: { language: language },
+            socketUrl: "http://localhost:5005", // Replace with your server URL
+            socketPath: "/socket.io/",
+            title: "Sevasathi",
+            subtitle: language === "en" ? "Your Friendly Healthcare Companion" : "आपका मित्रवत स्वास्थ्य साथी",
+            params: { "storage": "session" }
+        }, null);
+    }
+
+    // english language 
+    loadChatbot(currentLanguage);
+
+    // Chat Window
+    document.getElementById("chat-toggle").addEventListener("click", function() {
+        const chatWindow = document.getElementById("chat-window");
+        chatWindow.style.display = (chatWindow.style.display === "flex") ? "none" : "flex";
+    });
+
+    // Language 
+    document.getElementById("lang-toggle").addEventListener("click", function() {
+        currentLanguage = (currentLanguage === "en") ? "hi" : "en";
+        this.innerText = currentLanguage === "en" ? "हिंदी" : "EN";
+        loadChatbot(currentLanguage);
+    });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- script for search barr---------------------------------------------------------------------------------------------------------- -->
+
+    <script>
+        function handleSearch(event) {
+            event.preventDefault(); // Prevent form from submitting normally
+            const input = document.getElementById("searchInput").value.trim().toLowerCase();
+
+            switch (input) {
+                case "yoga":
+                    window.location.href = "yoga.html";
+                    break;
+                case "main":
+                    window.location.href = "main.html";
+                    break;
+                case "nutrition":
+                    window.location.href = "nutrition.html";
+                    break;
+                case "aboutus":
+                    window.location.href = "aboutus.html";
+                    break;
+                case "medication":
+                    window.location.href = "medication.html";
+                    break;
+
+
+                case "Blogs":
+                    window.location.href = "https://www.health.harvard.edu/blog";
+                    break;
+
+
+
+
+
+
+
+
+
+
+
+                default:
+                    alert("Page not found. Try: about, contact, home, or team.");
+            }
+
+            return false;
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

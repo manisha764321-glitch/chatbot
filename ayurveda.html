@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayurveda | SevaSathi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .center-section {
+      height: 30vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-color: #f8f9fa;
+      padding: 1px;
+    }
+
+    h1 {
+      margin-bottom: 1px;
+      font-size: 2rem;
+    }
+
+    p {
+      margin-bottom: 0;
+      font-size: 1rem;
+    }
+
+    .custom-img {
+      width: 100%;
+      height: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary       ">
+
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="medbot.html">SEVASATHI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="main.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle active" href="main.html" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="true">
+                            More
+                        </a>
+                        <ul class="dropdown-menu   ">
+                            <li><a class="dropdown-item active" href="https://www.health.harvard.edu/blog">Blogs</a>
+                            </li>
+                            <li><a class="dropdown-item active" href="healthcare tips.html">Healthcare Tips
+                                </a></li>
+                            <li>
+                                <hr class="dropdown-divider ">
+                            </li>
+                            <li><a class="dropdown-item active" href="aboutus.html">About us</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+
+
+
+
+
+                <form class="d-flex" role="search" onsubmit="return handleSearch(event)">
+                    <input id="searchInput" class="form-control me-2" type="search"
+                        placeholder="Search (e.g. about, contact, home)" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Header -->
+  <div class="center-section bg-success text-white">
+    <div>
+      <h1 class="display-5 fw-bold">Ayurveda</h1>
+      <p class="lead">“Balance your body, mind, and soul the natural way.”</p>
+    </div>
+  </div>
+
+  <!-- Section 1: What is Ayurveda -->
+  <div class="container px-4 text-center my-5">
+    <div class="row gx-5 align-items-center text p-4 rounded">
+      <div class="col-md-6">
+        <div class="p-3">
+          <h1 class="mb-3">What is Ayurveda?</h1>
+          <p class="mb-4">
+            Ayurveda is a 5,000-year-old holistic healing system from India. It emphasizes natural therapies, proper diet, lifestyle habits, and herbal remedies tailored to individual body types (Doshas: Vata, Pitta, Kapha).
+          </p>
+          <br><br>
+          <div class="d-flex justify-content-center gap-3">
+           <a href="medbot.html" class="btn btn-primary"> Ask Sevasathi </a>
+            <a href="main.html" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 ">
+        <div class="p-3 custom-img   center-section">
+          <img src="image 4.jpeg" alt="Ayurveda Image" class="img-fluid custom-img">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Section 2: Info Cards -->
+  <div class="container py-5 text-center">
+    <h2 class="mb-4 text-success fw-bold">All About Ayurveda</h2>
+    <p class="mb-5 text-muted fs-5">Discover nature’s ancient way of healing — rooted in balance and inner harmony.</p>
+
+    <div class="row">
+      <!-- Benefits -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-success">Benefits</h5>
+            <ul class="text-start">
+              <li>Natural detox & immunity boost</li>
+              <li>Better digestion & energy</li>
+              <li>Stress and anxiety relief</li>
+              <li>Improved sleep and skin health</li>
+              <li>Personalized wellness approach</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doshas -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-success"> Dosha Types</h5>
+            <ul class="text-start">
+              <li><strong>Vata:</strong> Air & space – creative, active</li>
+              <li><strong>Pitta:</strong> Fire – focused, driven</li>
+              <li><strong>Kapha:</strong> Earth & water – calm, grounded</li>
+              <li>Balance leads to wellness</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Daily Tips -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-success"> Daily Ayurvedic Tips</h5>
+            <ul class="text-start">
+              <li>Start day with warm lemon water</li>
+              <li>Eat according to your Dosha</li>
+              <li>Use herbs like turmeric & ashwagandha</li>
+              <li>Self-massage with warm oil (Abhyanga)</li>
+              <li>Follow a regular sleep schedule</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="mt-5">
+      <h4 class="text-success fw-semibold mb-3"> Embrace the Ayurvedic Lifestyle</h4>
+      <p class="text-muted mb-3">Let nature guide your path to lasting wellness and inner peace.</p>
+      <a href="https://ayurvedicexpert.com/" class="btn btn-success btn-lg">Consult Ayurveda Expert Online </a>
+      <a href="#start-now" class="btn btn-success btn-lg">Ask SEVASATHI</a>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Footer -->
+  <footer class="bg-success text-white pt-5 pb-4 mt-5">
+    <div class="container text-md-left">
+      <div class="row text-md-left">
+        <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 font-weight-bold">SevaSathi Ayurveda</h5>
+          <p>Empowering holistic healing using ancient Ayurvedic wisdom for a healthier tomorrow.</p>
+        </div>
+
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 font-weight-bold">Explore</h5>
+          <p><a href="main.html" class="text-white text-decoration-none">Home</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Nutrition</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Yoga</a></p>
+          <p><a href="aboutus.html" class="text-white text-decoration-none">About Us</a></p>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-md-12 text-center bg-primary py-2">
+          <p class="mb-0"><a href="main.html" class="text-white text-decoration-none">More Information</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+<script>
+        function handleSearch(event) {
+            event.preventDefault(); // Prevent form from submitting normally
+            const input = document.getElementById("searchInput").value.trim().toLowerCase();
+
+            switch (input) {
+                case "yoga":
+                    window.location.href = "yoga.html";
+                    break;
+                case "main":
+                    window.location.href = "main.html";
+                    break;
+                case "nutrition":
+                    window.location.href = "nutrition.html";
+                    break;
+                case "aboutus":
+                    window.location.href = "aboutus.html";
+                    break;
+                case "medication":
+                    window.location.href = "medication.html";
+                    break;
+
+
+                case "Blogs":
+                    window.location.href = "https://www.health.harvard.edu/blog";
+                    break;
+
+
+
+
+
+
+
+
+
+
+
+                default:
+                    alert("Page not found. Try: about, contact, home, or team.");
+            }
+
+            return false;
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
